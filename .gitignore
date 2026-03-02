@@ -1,0 +1,10 @@
+target/
+.venv/
+__pycache__/
+*.so
+*.pyd
+*.pdb
+*.egg-info/
+dist/
+*.whl
+test_verify.py
